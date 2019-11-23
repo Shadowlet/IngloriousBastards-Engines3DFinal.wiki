@@ -1,6 +1,6 @@
-### Balloon Hop
+# Balloon Hop
 
 ## Group Members:
-# * Jaimeson
-# * Jeffrey
-# * Zachary
+* Jaimeson
+* Jeffrey
+* Zachary
