@@ -1,6 +1,6 @@
 # Balloon Hop
 
 ## Group Members:
-* Jaimeson
-* Jeffrey
-* Zachary
+* Jamieson - Balloon Spawner Grid
+* Jeffrey - Player Character
+* Zachary - Game Management / UI
