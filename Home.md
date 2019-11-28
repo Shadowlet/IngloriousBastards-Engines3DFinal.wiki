@@ -3,4 +3,4 @@
 ## Group Members:
 * Jaimeson - Balloon Spawner Grid
 * Jeffrey - Player Character
-* Zachary - Game Management / UI
+* Zachary - Game Management / UI / Score. Filling out extra responsibilities.
