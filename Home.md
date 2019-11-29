@@ -1,4 +1,7 @@
 # Balloon Hop
+**Intended Platforms:** Windows PC
+**Target Audience:** Kids and Up
+**Genre:** Arcade, Platformer
 ## Group Members
 * Jaimeson - Balloon Spawner Grid / Lava Floor
 * Jeffrey - Player Character
