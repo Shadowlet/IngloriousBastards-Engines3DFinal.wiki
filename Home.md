@@ -1,7 +1,7 @@
 # Balloon Hop
 **Intended Platforms:** Windows PC
 
-**Target Audience:** Kids and Up
+**Target Audience:** Everyone
 
 **Genre:** Arcade, Platformer
 ## Group Members
