@@ -20,5 +20,9 @@ Balloon Man has no air control except for the two abilities he has been granted
 These will spawn out of boxes at the bottom and will pop if touched by the player and make them bounce. Otherwise, they will pop after a certain amount of time
 ### Lava Floor:
 This is basically the kill zone and will kill the player if the two make contact
-
+## Input Management
+* WASD Keys - Controls the player movement on the platform before playing the game
+* Mouse - This rotates the player and player camera
+* Shift Key - Dash Button
+* Space Key - Jump Button
 
