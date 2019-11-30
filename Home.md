@@ -11,7 +11,7 @@
 ## Game Overview
 The player controls Balloon Man from a third person perspective. They will have to bounce off of balloons in order to not fall into the lava floor.
 ## Plot & Setting
-Balloon Man love balloons. One day a mysterious individual invites him out to test a new attraction they have been working on. The Balloon Spawner 2.0 is a machine that infinitely spawns balloons out of thin air in a grid-based layout. Balloon Man, jumping for joy can't wait to test it and hops in immediately. The kicker for is that once someone enters the arena they can never leave. As he is about to start, a floor of lava opens up underneath him and Balloon Man starts to realize the situation he is in. To add to this, _Jump Around_ from the _House of Pain_ constantly plays in the background. The only thing Balloon Man can do is bounce off the rising balloons to survive this endless nightmare.
+Balloon Man love balloons. One day a mysterious individual invites him out to test a new attraction they have been working on. The Balloon Spawner 2.0 is a machine that infinitely spawns balloons out of thin air in a grid-based layout. Balloon Man, jumping for joy can't wait to test it and hops in immediately. The kicker for is that once someone enters the arena they can never leave. As he is about to start, a floor of lava opens up underneath him and Balloon Man starts to realize the situation he is in. To add to his peril, _Jump Around_ from the _House of Pain_ plays in the background. The only thing Balloon Man can do is bounce off the rising balloons to survive this endless nightmare.
 ## Core Gameplay
 ### Movement: 
 The player will start and have general movement. Once they are in the air, only momentum will guide in a direction. If player bounces off a balloon will keep and gain more momentum, they do not have the freedom to change their direction except for one circumstances which is explained below.
@@ -33,4 +33,4 @@ This is basically the kill zone and will kill the player if the two make contact
 * Shift Key - Dash Button
 * Space Key - Jump Button
 ## Menu / User Interface
-
+Balloon Hop starts with a title card and a start button, accompanied by the game's theme song, _Jump Around_. Once the player click on the start button, the gameplay starts with Balloon Man on a platform with balloons starting to rise. In the game UI, there is a balloon counter in the top left corner, which displays how many balloons he popped. There is also a 'jump' and 'dash' icon, abilities to aid Balloon Man's survival. Should Balloon Man die, the game scene will switch to a score screen, tallying up the number of balloons popped, the max combo counter, and how long Balloon Man survived.
