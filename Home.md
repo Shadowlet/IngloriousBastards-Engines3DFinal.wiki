@@ -1,4 +1,4 @@
-# Balloon Hop
+# Balloon Hop (Game Design Document)
 **Intended Platforms:** Windows PC
 
 **Target Audience:** Everyone
